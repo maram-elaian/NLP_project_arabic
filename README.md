@@ -1,4 +1,4 @@
-# 💬 Arabic Emotion Detector
+#  Arabic Emotion Detector
 
 ### NLP_project_arabic — Arabic Text Emotion Classification
 
